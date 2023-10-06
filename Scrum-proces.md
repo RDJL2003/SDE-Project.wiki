@@ -1,0 +1,1 @@
+Hier worden alle documentatie bijgehouden die gaan over SCRUM
