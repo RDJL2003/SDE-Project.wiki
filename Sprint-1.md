@@ -13,4 +13,4 @@ In week 3 hebben wij als antwoord gekregen dat wij zelf de opdracht moesten uitb
 # Week 4
 In week 4 hebben wij de requirements, use cases en user stories laten valideren door Kees, wat allemaal is goedgekeurd. Daarna hebben wij het projectplan aangepast, het verslag opgesteld, planning gemaakt voor het project in hoofdlijnen, backlog gemaakt voor sprint 2, met daarbij taken toegewezen, scrum proces bijgehouden. 
 
-Retrospective:
+# Retrospective:
