@@ -12,3 +12,10 @@ Ramon: Ik had mijn design laten beoordelen door Kees. De feedback die ik heb ont
 Maarten: Ik had mijn design laten beoordelen door Kees. De feedback die ik heb ontvangen, heb ik toegepast in mijn design. Verder ga ik de documentatie van mijn design en de architectuur schrijven en een planning maken samen met de groep. 
 
 Ricky: Ik had mijn design laten beoordelen door Kees. De feedback die ik heb ontvangen, ga ik toepassen op mijn design. Ik had daarna ook nog wat extra onderzoek gedaan webshops, aangezien mijn design anders zal zijn dan mijn groep. Verder ga ik mijn design aanpassen, aan de documentatie werken en een planning maken met de groep
+
+# Week 2 23-10-2023 Stand-Up
+Ramon: Ik heb mijn figma design aangepast, met de bijbehorende theorie en bronnen. Het moet alleen nog in het verslag. Ik heb ook een klein begin gemaakt aan de html pagina. Ik ga verder nog werken aan de context probleemgebied beschrijven en verder met de de html pagina samen met de groep.
+
+Ricky: Ik heb mijn figma design aangepast, met de bijbehorende theorie en bronnen. Moet ook alleen nog in het verslag staan. Verder heb ik niks gedaan. Ik ga verder ook met de groep aan de html pagina werken en nog de laatste details zetten bij mijn figma design.
+
+Maarten: Ik heb mijn figma design aangepast, met de bijbehorende theorie. Ook de architectuur van de oplossing heb ik afgemaakt. Ik ga verder ook met de groep aan de html pagina werken.
