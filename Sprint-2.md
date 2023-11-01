@@ -23,3 +23,11 @@ Maarten: Ik heb mijn figma design aangepast, met de bijbehorende theorie. Ook de
 # Week 2 27-10-2023 Meeting
 
 Wij hadden op deze dag een meeting gepland samen met onze praktijkbedrijf in Waddinxveen. We hadden helaas geen stand-up gehouden, dus hierbij schrijf ik (Ricky) wat wij hebben gedaan die dag. Wij zijn begonnen met het laten zien van onze 3 prototype designs, 2 websites en 1 webshop. Na dat wij de feedback hebben ontvangen, zijn Maarten en Ricky hun designs gaan aanpassen. Dat was voor Ramon niet nodig, dus is hij een start gaan maken met de html landingspagina. Maarten en Ricky hadden na een tijdje hun prototype designs af en zijn daarna Ramon gaan helpen met de landingspagina. De commits van elk persoon is te zien in Github. 
+
+# Week 3 01-11-2023 Stand-up
+
+Maarten: Ik heb mijn prototype design aan de hand van de feedback van Kees verbetert en de mockups van de html landingspagina erin gezet. Verder ga ik vandaag en de komende tijd aan het verslag werken
+
+Ricky: Ik heb mijn prototype design aan de hand van de feedback van Kees verbetert en alle designs met de bijbehorende functies, op de html landingspagina gezet. Ik had ook nog de samenvatting gemaakt van de meeting op 27-10-2023 en op de wiki gezet (zie Week 2 27-10-2023 Meeting). Verder ga ik ook aan het verslag werken.
+
+Ramon: Ik heb mijn prototype design aan de hand van de feedback van Kees verbetert en had ik een begin gemaakt aan de html landingspagina. Verder ga ik werken aan het verslag en mijn gedeelte van de landingspagina.
