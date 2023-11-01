@@ -19,3 +19,7 @@ Ramon: Ik heb mijn figma design aangepast, met de bijbehorende theorie en bronne
 Ricky: Ik heb mijn figma design aangepast, met de bijbehorende theorie en bronnen. Moet ook alleen nog in het verslag staan. Verder heb ik niks gedaan. Ik ga verder ook met de groep aan de html pagina werken en nog de laatste details zetten bij mijn figma design.
 
 Maarten: Ik heb mijn figma design aangepast, met de bijbehorende theorie. Ook de architectuur van de oplossing heb ik afgemaakt. Ik ga verder ook met de groep aan de html pagina werken.
+
+# Week 2 27-10-2023 Meeting
+
+Wij hadden op deze dag een meeting gepland samen met onze praktijkbedrijf in Waddinxveen. We hadden helaas geen stand-up gehouden, dus hierbij schrijf ik (Ricky) wat wij hebben gedaan die dag. Wij zijn begonnen met het laten zien van onze 3 prototype designs, 2 websites en 1 webshop. Na dat wij de feedback hebben ontvangen, zijn Maarten en Ricky hun designs gaan aanpassen. Dat was voor Ramon niet nodig, dus is hij een start gaan maken met de html landingspagina. Maarten en Ricky hadden na een tijdje hun prototype designs af en zijn daarna Ramon gaan helpen met de landingspagina. De commits van elk persoon is te zien in Github. 
