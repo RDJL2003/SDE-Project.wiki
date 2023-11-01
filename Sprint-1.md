@@ -13,4 +13,10 @@ In week 3 hebben wij als antwoord gekregen dat wij zelf de opdracht moesten uitb
 # Week 4
 In week 4 hebben wij de requirements, use cases en user stories laten valideren door Kees, wat allemaal is goedgekeurd. Daarna hebben wij het projectplan aangepast, het verslag opgesteld, planning gemaakt voor het project in hoofdlijnen, backlog gemaakt voor sprint 2, met daarbij taken toegewezen, scrum proces bijgehouden. 
 
-# Retrospective:
+# Retrospective
+
+![Retrospective week 1](https://github.com/RDJL2003/SDE-Project/assets/101117997/988f8ddc-f138-4934-9915-92791bede138)
+
+Samenvatting
+In het algemeen is de samenwerking binnen de groep best goed gegaan. Elke groepslid hield zich aan de afspraken. Er is veel samengewerkt waardoor er veel meetings zijn gehouden, dit zorgde ervoor dat iedereen up-to-date was. Wat wij wel meer moesten doen is onderzoek doen voor het gehele project, maar dat hebben wij wat minder gedaan, omdat we vooral bezig waren met de requirements. Ook hadden we wel wat minder mogen kletsen, maar dat kwam vooral omdat wij het erg gezellig hebben met elkaar.
+
