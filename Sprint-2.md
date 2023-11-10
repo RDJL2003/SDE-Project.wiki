@@ -41,11 +41,15 @@ Ricky: Ik heb aan het verslag gewerkt: De documentatie van het product goed geze
 Maarten: Ik heb aan het verslag gewerkt: architectuur, ik heb mijn eigen stukje geschreven over mijn design, voorwoord en inleiding.
 Verder ga ik werken aan de presentatie voor maandag.
 
-# Week 4 06-11-2023 Samenvatting
+# Week 4: 06-11-2023 Samenvatting
 
 We zijn als groep naar het praktijkbedrijf geweest in Waddinxveen. Helaas had Ramon vertraging, dus waren Ricky en Maarten genoodzaakt om de presentatie te doen. De presentatie is wel goed verlopen, we hebben wel feedback gekregen die wij willen toepassen in de volgende sprints. Verder hebben wij met de feedback ook onze figma designs weer aangepast en afgestemd op elkaar en hebben wij een framework genaamd Angular, toegepast op onze HTML. Er is alleen een begin gemaakt.
 
 # Week 4: 10-11-2023 Stand-up
 
 ![image](https://github.com/RDJL2003/SDE-Project/assets/101117997/25cb119c-7f15-49e9-be67-95479be3615a)
+
+# Week 4: 10-11-2023 Retrospective
+
+![Retrospective Sprint 2](https://github.com/RDJL2003/SDE-Project/assets/101117997/9291eff8-3184-402b-8886-23f2670b5925)
 
