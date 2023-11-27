@@ -10,5 +10,9 @@ Wij hebben bij elkaar gezeten, om te kijken wat wij de komende blok gaan doen. V
 
 ![image](https://github.com/RDJL2003/SDE-Project/assets/101117997/bb45b192-2141-4342-af39-33878340bc52)
 
+# Week 3 27-11-2023
+![image](https://github.com/RDJL2003/SDE-Project/assets/101117997/d5c8a6e7-ff1b-4f05-8f2d-f2fc1ac2b25a)
+
+
 
 
