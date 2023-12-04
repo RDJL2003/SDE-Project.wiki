@@ -17,5 +17,12 @@ Wij hebben bij elkaar gezeten, om te kijken wat wij de komende blok gaan doen. V
 
 ![image](https://github.com/RDJL2003/SDE-Project/assets/101117997/32e61851-a007-4000-82ec-0f7e2da7d37b)
 
+# Week 4 04-12-2023
+
+## Online meeting
+Maarten voelde zich niet lekker
+
+![image](https://github.com/RDJL2003/SDE-Project/assets/101117997/0dd7da55-a2f8-4d57-a0cb-a83319865ba0)
+
 
 
