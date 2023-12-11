@@ -24,5 +24,7 @@ Maarten voelde zich niet lekker
 
 ![image](https://github.com/RDJL2003/SDE-Project/assets/101117997/0dd7da55-a2f8-4d57-a0cb-a83319865ba0)
 
+# Week 4 Retrospective
 
+![20231211_123122](https://github.com/RDJL2003/SDE-Project/assets/101117997/6bbd2094-a583-405b-94a5-e6bd964ed3bf)
 
