@@ -28,3 +28,5 @@ Maarten voelde zich niet lekker
 
 ![20231211_123122](https://github.com/RDJL2003/SDE-Project/assets/101117997/6bbd2094-a583-405b-94a5-e6bd964ed3bf)
 
+# Einde Sprint 3 Scrumboard
+![image](https://github.com/RDJL2003/SDE-Project/assets/101117997/df85c6cf-4a49-4938-af28-c547147a348d)
