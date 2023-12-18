@@ -8,3 +8,7 @@
 # Week 1 14-12-2023
 
 ![image](https://github.com/RDJL2003/SDE-Project/assets/101117997/71663d5e-f171-49dc-9d81-2bafe00de2be)
+
+# Week 2 18-12-2023
+
+![image](https://github.com/RDJL2003/SDE-Project/assets/101117997/dc64db61-fbfd-40a2-9427-445e42d58966)
