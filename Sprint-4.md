@@ -20,3 +20,7 @@
 
 ![image](https://github.com/RDJL2003/SDE-Project/assets/101117997/df023377-2e6f-450a-b12e-9cf659d8cdc4)
 
+# Week 4 19-1-2024
+
+![image](https://github.com/RDJL2003/SDE-Project/assets/101117997/b6280657-be5f-40b3-8832-5f991eef083f)
+
