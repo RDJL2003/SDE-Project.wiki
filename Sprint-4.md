@@ -27,3 +27,7 @@
 # Week 5 22-01-2024
 
 ![image](https://github.com/RDJL2003/SDE-Project/assets/101117997/cc127527-9be3-4624-b630-488a74f55194)
+
+# Week 5 26-01-2024 Retrospective
+
+![20240122_130719](https://github.com/RDJL2003/SDE-Project/assets/101117997/6b61473d-595c-42dd-98f5-3cebc7d2029b)
