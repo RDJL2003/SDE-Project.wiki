@@ -31,3 +31,7 @@
 # Week 5 26-01-2024 Retrospective
 
 ![20240122_130719](https://github.com/RDJL2003/SDE-Project/assets/101117997/6b61473d-595c-42dd-98f5-3cebc7d2029b)
+
+# Einde Sprint 4 Scrumboard
+
+![image](https://github.com/RDJL2003/SDE-Project/assets/101117997/4e87f720-4c77-4435-96ef-8018e1e13a1f)
