@@ -1,3 +1,8 @@
+# Begin Scrumboard
+
+![image](https://github.com/RDJL2003/SDE-Project/assets/101117997/efa3b306-4787-481d-ac33-978b336cff6f)
+
+
 # Week 1 13-11-2023
 
 ![image](https://github.com/RDJL2003/SDE-Project/assets/101117997/291db7b7-9abe-45cf-9d7e-8599f4ac7de9)
