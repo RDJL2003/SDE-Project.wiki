@@ -34,4 +34,4 @@
 
 # Einde Sprint 4 Scrumboard
 
-![image](https://github.com/RDJL2003/SDE-Project/assets/101117997/4e87f720-4c77-4435-96ef-8018e1e13a1f)
+![image](https://github.com/RDJL2003/SDE-Project/assets/101117997/0f46e275-b77c-4d29-95a2-340260b40f56)
